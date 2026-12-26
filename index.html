@@ -59,16 +59,28 @@
                 <fieldset class="field">
                     <legend>Budget Style:</legend>
                     <label><input type="radio" id="budget-style-luxury" name="budgetStyle" value="Budget" > Budget</label>
-                    <label><input type="radio" id="budget-style-moderate" name="budgetStyle" value="Standard" > Standard</label>
-                    <label><input type="radio" id="budget-style-budget" name="budgetStyle" value="Comfort" > Comfort</label>
+                    <label><input type="radio" id="budget-style-standard" name="budgetStyle" value="Standard" > Standard</label>
+                    <label><input type="radio" id="budget-style-comfort" name="budgetStyle" value="Comfort" > Comfort</label>
                 </fieldset>
                 <p id="form-error" class="form-error" role="alert"></p>
-            </form>
-        </section>
                 <button type="submit">Plan Trip</button>
             </form>
-            <p>Choose your destination and start planning your trip.</p>
-            <div id="plan-form-container"></div>
+            <div class="browser-tools">
+                <label for="attraction-search">Search Attraction</label>
+                <input type="text" id="attraction-search" placeholder="Enter attraction name">
+                
+            </div>
+            <div class="category-chips">
+                <button type="button" class="category-chip" data-category="All">All</button><!--data-category---is used for js, label the button-->
+                <button type="button" class="category-chip" data-category="Heritage">Heritage</button>
+                <button type="button" class="category-chip" data-category="Nature">Nature</button>
+                <button type="button" class="category-chip" data-category="Adventure">Adventure</button>
+                <button type="button" class="category-chip" data-category="Shopping">Shopping</button>
+                <button type="button" class="category-chip" data-category="Food">Food</button>
+            </div>
+            <div id="attraction-grid"></div>
+            <div id="day-panels"></div>
+        </section>
     </main>
 </body>
 </html>
