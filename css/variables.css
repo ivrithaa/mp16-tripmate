@@ -1,0 +1,18 @@
+:root {
+  --color-primary: hsl(174, 72%, 28%);
+  --color-secondary: hsl(32, 92%, 48%);
+  --color-bg: hsl(42, 60%, 97%);
+  --color-surface: hsl(0, 0%, 100%);
+  --color-text: hsl(200, 25%, 16%);
+  --color-muted: hsl(200, 14%, 40%);
+  --color-border: hsl(174, 20%, 80%);
+  --space-3: 1rem;
+  --radius: 0.75rem;
+}
+html[data-theme="dark"] {
+  --color-bg: hsl(200, 28%, 10%);
+  --color-surface: hsl(200, 24%, 16%);
+  --color-text: hsl(42, 40%, 94%);
+  --color-muted: hsl(42, 18%, 74%);
+  --color-border: hsl(200, 16%, 34%);
+}
