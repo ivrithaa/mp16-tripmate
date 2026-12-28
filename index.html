@@ -39,7 +39,7 @@
                     <input type="text" id="trip-name" name="tripName" placeholder="Pondicherry" >
                 </div>
                 <div class="field">
-                    <label for="destination">Destination: </label>
+                    <label for="destination">Destination: </label><!--label-"for" and "id" should match -> which connect them for accessibility (like navigate)-->
                     <select id="destination" name="destination" >
                         <option value="">Select a destination</option>
                     </select>
@@ -58,7 +58,7 @@
                 </div>
                 <fieldset class="field">
                     <legend>Budget Style:</legend>
-                    <label><input type="radio" id="budget-style-luxury" name="budgetStyle" value="Budget" > Budget</label>
+                    <label><input type="radio" id="budget-style-budget" name="budgetStyle" value="Budget" > Budget</label>
                     <label><input type="radio" id="budget-style-standard" name="budgetStyle" value="Standard" > Standard</label>
                     <label><input type="radio" id="budget-style-comfort" name="budgetStyle" value="Comfort" > Comfort</label>
                 </fieldset>
@@ -81,6 +81,75 @@
             <div id="attraction-grid"></div>
             <div id="day-panels"></div>
         </section>
+        <section id="budget" class="section">
+            <h2>Budget Estimate</h2>
+            <table id="budget-table">
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Amount</th>
+                    </tr>
+                </thead>
+                <tbody id="budget-body">
+                    <tr><td>Entry Fee</td><td id="budget-entry">Rs: 0</td></tr>
+                    <tr><td>Stay</td><td id="budget-stay">Rs: 0</td></tr>
+                    <tr><td>Food</td><td id="budget-food">Rs: 0</td></tr>
+                    <tr><td>Local Travel</td><td id="budget-travel">Rs: 0</td></tr>
+                    <tr><td>Total</td><td id="budget-total">Rs: 0</td></tr>
+                    <tr><td>Per Person</td><td id="budget-per-person">Rs: 0   </td></tr>      
+                </tbody>
+            </table>
+        </section>
+        <section id="saved" class="section">
+            <h2>Saved Trips</h2>
+            <button type="button" id="save-trips">Save Trips</button>
+            <button type="button" id="print-trips">Print Itinerary</button>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Code</th>
+                        <th>Name</th>
+                        <th>Destination</th>
+                        <th>Dates</th>
+                        <th>Days</th>
+                        <th>Total</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="saved-body">
+                </tbody>
+
+            </table>
+            <p id="saved-empty">No saved trips yet.</p>
+        </section>
+        <section id="guide" class="section" aria-labelledby="guide-heading">
+            <h2 id="guide-heading">Travel Guide</h2>
+            <ul class="tips-list">
+                <li>Check the closed day before adding a place.</li>
+                <li>Keep each day under 10 hours.</li>
+                <li>Carry water and start early.</li>
+                <li>Keep some free time in every day.</li>
+            </ul>
+            <figure class="video-figure">
+                <div class="video-wrap">
+                <iframe src="https://www.youtube-nocookie.com/embed/LXb3EKWsInQ" title="Travel inspiration video" loading="lazy" allowfullscreen></iframe>
+                </div>
+                <figcaption>Travel inspiration video</figcaption>
+            </figure>
+        </section>
     </main>
+    <footer class="site-footer">
+        <p>© 2026 TripMate · MP-16 Trip Itinerary Planner</p>
+        <label><input type="checkbox" id="simulate-error"> Simulate server error</label>
+        <a href="#home">Back to top</a>
+        </footer>
+        <p id="loading-indicator" class="loading-indicator" role="status" hidden>Loading…</p>
+        <div id="toast-container" class="toast-container" aria-live="polite"></div>
+        <script src="js/data.js"></script>
+        <script src="js/utils.js"></script>
+        <script src="js/api.js"></script>
+        <script src="js/planner.js"></script>
+        <script src="js/budget.js"></script>
+        <script src="js/app.js"></script>
 </body>
 </html>
